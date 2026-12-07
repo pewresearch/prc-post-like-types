@@ -24,7 +24,7 @@ Registers a set of independent, `post`-mirroring custom post types for PRC Platf
 
 All types share these base taxonomies: `category`, `collection`, `formats`, `languages`, `research-teams`.
 
-All types support: `title`, `editor`, `excerpt`, `author`, `thumbnail`, `revisions`, `prc-revisions`, `custom-fields`, `comments`, `prc-schema-seo`, `prc-social`, `prc-bylines`, `prc-art-direction`, `prc-related-posts`, `prc-datasets`, `prc-collections`, `prc-sitemap`, `prc-markdown-for-agents`. Types with `pub_listing` additionally support `prc-publication-listing`.
+All types support: `title`, `editor`, `excerpt`, `author`, `thumbnail`, `revisions`, `prc-revisions`, `custom-fields`, `comments`, `prc-schema-seo`, `prc-social`, `prc-bylines`, `prc-art-direction`, `prc-related-posts`, `prc-datasets`, `prc-collections`, `prc-sitemap`, `content-for-agents`. Types with `pub_listing` additionally support `prc-publication-listing`.
 
 ## Permalink structure
 

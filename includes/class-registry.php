@@ -198,7 +198,7 @@ class Registry {
 			'prc-datasets',
 			'prc-collections',
 			'prc-sitemap',
-			'prc-markdown-for-agents',
+			'content-for-agents',
 			'prc-spoken-article',
 			'prc-publish-workflows',
 		);
