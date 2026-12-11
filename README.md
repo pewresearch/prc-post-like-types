@@ -19,8 +19,8 @@ Registers a set of independent, `post`-mirroring custom post types for PRC Platf
 | Post type       | Rewrite slug    | `pub_listing` | Taxonomies (additional)                                       |
 | --------------- | --------------- | ------------- | ------------------------------------------------------------- |
 | `decoded`       | `decoded`       | yes           | `decoded-category`, `bylines`, `category`, `_post_visibility` |
-| `press-release` | `press-release` | no            | `collection`                                                 |
-| `short-read`    | `short-reads`   | yes           | `datasets`, `collection`, `bylines`, `_post_visibility`      |
+| `press-release` | `press-release` | no            | `collection`                                                  |
+| `short-read`    | `short-reads`   | yes           | `datasets`, `collection`, `bylines`, `_post_visibility`       |
 
 All types share these base taxonomies: `category`, `collection`, `formats`, `languages`, `research-teams`.
 
@@ -37,13 +37,13 @@ Unpublished posts fall through to the default URL and are unaffected.
 
 ## Key files
 
-| File                                                 | Purpose                                                                                                     |
-| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `prc-post-like-types.php`                            | Plugin entry point; defines constants and boots `Plugin`                                                    |
-| `includes/class-plugin.php`                          | Wires dependencies, instantiates `Registry` with all three post type definitions                            |
-| `includes/class-registry.php`                        | Core logic: post type construction, rewrite rules, permalink filtering, format enforcement, pipeline opt-in |
-| `includes/class-cli.php`                             | WP-CLI: `prc templates bulk-update` for `_wp_page_template` migrations at scale (VIP bulk patterns)         |
-| `includes/class-loader.php`                          | Collects and registers all `add_action` / `add_filter` calls with WordPress                                 |
+| File                          | Purpose                                                                                                     |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `prc-post-like-types.php`     | Plugin entry point; defines constants and boots `Plugin`                                                    |
+| `includes/class-plugin.php`   | Wires dependencies, instantiates `Registry` with all three post type definitions                            |
+| `includes/class-registry.php` | Core logic: post type construction, rewrite rules, permalink filtering, format enforcement, pipeline opt-in |
+| `includes/class-cli.php`      | WP-CLI: `prc templates bulk-update` for `_wp_page_template` migrations at scale (VIP bulk patterns)         |
+| `includes/class-loader.php`   | Collects and registers all `add_action` / `add_filter` calls with WordPress                                 |
 
 ## Filters / hooks
 
